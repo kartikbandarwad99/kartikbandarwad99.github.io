@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Mintmind: original puzzle games</title>
+<style>
+  :root {
+    --background: #F3F6F2;
+    --ink: #10231C;
+    --ink-soft: #55625B;
+    --accent: #0B7A4E;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --background: #0E1012;
+      --ink: #FFFFFF;
+      --ink-soft: #B8BEC6;
+      --accent: #3DDC97;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background-color: var(--background);
+    color: var(--ink);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    font-size: 17px;
+    line-height: 1.6;
+  }
+  main {
+    max-width: 640px;
+    margin: 0 auto;
+    padding: 48px 20px;
+  }
+  h1 {
+    margin: 0 0 12px;
+    font-size: 40px;
+    line-height: 1.1;
+    letter-spacing: 0.02em;
+  }
+  p { margin: 0 0 16px; overflow-wrap: break-word; }
+  .soft { color: var(--ink-soft); }
+  a { color: var(--accent); font-weight: 600; }
+  h2 {
+    margin: 32px 0 8px;
+    font-size: 20px;
+  }
+</style>
+</head>
+<body>
+<main>
+  <h1 data-testid="site-name">Mintmind</h1>
+  <p>Mintmind is a set of original puzzle games for iPhone and Android, with a fresh daily challenge in every game.</p>
+  <p class="soft">Every game plays offline, and there are no accounts to make: open the app and play.</p>
+
+  <h2>Privacy</h2>
+  <p>Read how Mintmind handles your data in the <a href="privacy.html" data-testid="privacy-link">privacy policy</a>.</p>
+
+  <h2>Support</h2>
+  <p>Questions, bugs or ideas? Write to <a href="mailto:kbandarwad@gmail.com" data-testid="contact-email">kbandarwad@gmail.com</a>.</p>
+</main>
+</body>
+</html>
