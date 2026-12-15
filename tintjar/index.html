@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Tintjar</title>
+<style>
+  :root {
+    --background: #F5F1EA;
+    --ink: #1F1D1A;
+    --ink-soft: #6B655C;
+    --accent: #1F1D1A;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --background: #0F0F11;
+      --ink: #F2EFEA;
+      --ink-soft: #A9A49C;
+      --accent: #F2EFEA;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background-color: var(--background);
+    color: var(--ink);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    font-size: 17px;
+    line-height: 1.6;
+  }
+  main {
+    max-width: 640px;
+    margin: 0 auto;
+    padding: 48px 20px;
+  }
+  h1 {
+    margin: 0 0 8px;
+    font-size: 32px;
+    line-height: 1.15;
+  }
+  h2 {
+    margin: 32px 0 8px;
+    font-size: 20px;
+    line-height: 1.3;
+  }
+  p, li { overflow-wrap: break-word; }
+  p { margin: 0 0 16px; }
+  ul { margin: 0 0 16px; padding-left: 22px; }
+  li { margin-bottom: 6px; }
+  .soft { color: var(--ink-soft); }
+  a { color: var(--accent); font-weight: 600; }
+</style>
+</head>
+<body>
+<main>
+  <h1 data-testid="site-name">Tintjar</h1>
+  <p>Tintjar is an original colour-sort puzzle for Android and iPhone. Tap a jar to lift its top pieces, drop them into another jar, and finish when every jar holds one colour. Each level paints part of a pixel picture for your album.</p>
+  <p class="soft">It plays fully offline, with no timers and no accounts: open the app and play.</p>
+
+  <h2>Privacy and terms</h2>
+  <p>Read how Tintjar handles your data in the <a href="privacy.html" data-testid="privacy-link">privacy policy</a>, and the rules for using the app in the <a href="terms.html" data-testid="terms-link">terms of service</a>.</p>
+
+  <h2>Support</h2>
+  <p>Questions, bugs or ideas? Write to <a href="mailto:kbandarwad@gmail.com" data-testid="contact-email">kbandarwad@gmail.com</a>.</p>
+</main>
+</body>
+</html>
